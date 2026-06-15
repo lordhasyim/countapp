@@ -12,3 +12,4 @@ assets/icon.ico
 assets/logo.png
 .env
 tests/output/
+tests/samples
