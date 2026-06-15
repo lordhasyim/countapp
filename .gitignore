@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+dist/
+build/
+*.spec
+data/counts.db
+data/photos/
+data/exports/
+assets/icon.ico
+assets/logo.png
+.env
+tests/output/
